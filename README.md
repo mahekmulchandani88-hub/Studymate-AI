@@ -89,13 +89,6 @@ agent/
   graph.py        LangGraph nodes, routing and loop logic
 ```
 
-## Screenshots
 
-![Agent log and schedule](screenshots/agent-schedule.png)
-![Adaptive quiz](screenshots/quiz.png)
-![Scores after re-planning](screenshots/scores.png)
-![PDF Chat with source excerpts](screenshots/pdf-chat.png)
-
----
 
 *Built with ❤️ using Python and Streamlit*
