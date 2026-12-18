@@ -1,3 +1,6 @@
 .env
+.sf/
 __pycache__/
-*.pyc
+test_agent.py
+check_pdf.py
+*.pdf
